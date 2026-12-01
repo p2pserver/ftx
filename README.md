@@ -1,1 +1,1 @@
-# foreex
+# forex
